@@ -46,3 +46,6 @@ ks_lab/exp1/data/MNIST/raw
 .venv/
 venv/
 __pycache__/
+
+ks_lab/exp4/.data
+ks_lab/exp4/data
